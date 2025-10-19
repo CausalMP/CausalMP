@@ -25,7 +25,7 @@ A Python package for counterfactual estimation and simulation in causal inferenc
 
 ### Runner Module
 - Combined simulation and estimation
-- Result visualization
+- Built-in visualization tools
 - Multi-run experiments
 - Parallel processing support
 
