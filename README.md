@@ -1,4 +1,4 @@
-# causalmp
+# CausalMP
 
 A Python package for counterfactual estimation and simulation in causal inference scenarios. The package provides tools for researchers and practitioners to perform counterfactual analysis through both estimation and simulation approaches.
 
